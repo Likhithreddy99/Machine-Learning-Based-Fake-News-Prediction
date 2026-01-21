@@ -1,0 +1,14 @@
+# Virtual environments
+my_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (optional but recommended)
+*.pkl
+
+# OS files
+.DS_Store
